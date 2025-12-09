@@ -12,11 +12,11 @@ ea@daneman.dk
 
 ## Profile
 
-I amplify organisations. For more than a decade, I’ve helped Product, Engineering, and Innovation leaders scale teams, sharpen strategy, and build the operating backbone that keeps execution tight. I create clarity, simplify complexity, and unite people around what matters — enabling teams to move faster, collaborate better, and deliver real impact.
+I amplify organisations. For more than a decade, I've helped Product, Engineering, and Innovation leaders scale teams, sharpen strategy, and build the operating backbone that keeps execution tight. I create clarity, simplify complexity, and unite people around what matters — enabling teams to move faster, collaborate better, and deliver real impact.
 
 My unfair advantage is seeing the whole system: connecting the right people at the right time, turning strategy into rhythms, decisions, and momentum. I build the structures that allow teams to focus on what they do best — building great products.
 
-This is the core of the Chief of Staff role at Veo: aligning strategy, planning cycles, leadership forums, cross-functional decisions, dependencies, communication, and organisational design. It’s the work I already do — and love.
+This is the core of the Chief of Staff role at Veo: aligning strategy, planning cycles, leadership forums, cross-functional decisions, dependencies, communication, and organisational design. It's the work I already do — and love.
 
 ---
 
@@ -31,7 +31,7 @@ Operating Rhythms & Planning Cycles · OKRs & Strategy Execution · Cross-Functi
 ### Tribe Coach @ DFDS
 **August 2025 – Present**
 
-- Designed and ran the Tribe’s full planning cadence and OKR cycle, improving prioritisation, decision clarity, and execution readiness across nine product and engineering teams.  
+- Designed and ran the Tribe's full planning cadence and OKR cycle, improving prioritisation, decision clarity, and execution readiness across nine product and engineering teams.  
 - Facilitated leadership offsites and strategy sessions that increased alignment, capability visibility, and strategic focus.  
 - Partnered with the CTO on portfolio structure, cross-team dependencies, and organisational implications of new AI initiatives.  
 - Introduced streamlined decision forums and communication formats that strengthened leadership cohesion and accelerated follow-through.
@@ -65,14 +65,14 @@ Hands-on experience with org design, planning cycles, leadership alignment, and 
 - Led a trust and openness program grounded in Pulse and qualitative insights that strengthened collaboration and psychological safety.
 
 **Why this matters for Veo:**  
-Experience scaling a multidisciplinary builder organisation mirrors Veo’s growth. You’ve already shaped the leadership forums, decision structures, and cross-functional DNA needed to maintain cohesion at scale.
+Experience scaling a multidisciplinary builder organisation mirrors Veo's growth. You've already shaped the leadership forums, decision structures, and cross-functional DNA needed to maintain cohesion at scale.
 
 ---
 
 ### Agile Transformation Coach @ Nuuday
 **January 2019 – August 2021**
 
-- Co-led Scandinavia’s largest enterprise agile transformation (2,500 people), improving flow across product, engineering, and business.  
+- Co-led Scandinavia's largest enterprise agile transformation (2,500 people), improving flow across product, engineering, and business.  
 - Created the Nuuday Agile Playbook adopted by 1,500+ employees, accelerating shared understanding of roles and execution.  
 - Embedded OKRs, value tracking, and leadership rituals to focus organisational effort on measurable outcomes.  
 - Coached Tribe Leads and Product Owners, resulting in a 10% uplift in team satisfaction.
@@ -123,7 +123,7 @@ You naturally bridge product, engineering, and business — critical for surfaci
 - Built foundational processes, coordinated hiring, and developed internal communication during rapid growth.
 
 **Why this matters for Veo:**  
-You’ve been the operational right hand before — building structure, enabling speed, and maintaining clarity during scale-ups.
+You've been the operational right hand before — building structure, enabling speed, and maintaining clarity during scale-ups.
 
 ---
 
