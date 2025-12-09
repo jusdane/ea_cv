@@ -1,85 +1,138 @@
 # Ea Daneman
 
-## Executive Advisor / Chief of Staff / Strategy & Innovation Operations
+## Organisational Builder · Execution Accelerator · Product & Tech Integrator
 
 ---
 
 ## Contact
-
 +45 22145103  
-ea.lunbjerg.daneman@lego.com
+ea@daneman.dk
 
 ---
 
 ## Profile
 
-Strategic advisor and innovation leader with 10+ years driving org performance, alignment, and leadership excellence across iconic Danish organisations, including The LEGO Group, Danske Bank, TDC/Nuuday & Netcompany. After four years of cross-country commuting, I'm ready to channel that energy into a mission that fires me up—and yours does.
+I amplify organisations. For more than a decade, I’ve helped Product, Engineering, and Innovation leaders scale teams, sharpen strategy, and build the operating backbone that keeps execution tight. I create clarity, simplify complexity, and unite people around what matters — enabling teams to move faster, collaborate better, and deliver real impact.
 
-I'm especially drawn to roles that blend strategic influence with hands-on execution, ideally in R&D or innovation. While I am not specialised in pharma (yet), I thrive on diving into new industries and building alignment between strategy, people, and operations—so teams execute faster, collaborate better, and deliver stronger solutions to market.
+My unfair advantage is seeing the whole system: connecting the right people at the right time, turning strategy into rhythms, decisions, and momentum. I build the structures that allow teams to focus on what they do best — building great products.
 
----
-
-## Experience
-
-### Executive Advisor / Innovation Operations @ The LEGO Group
-**2024 - Present**
-
-- Advisor to the VP of a global, engineering department & their team - responsible for strategy execution, alignment, and leadership team performance
-- Drove a successful org reset post-transformation, resulting in a +8pt improvement in Mot&Sat '2024
-- Co-created and operationalised a 5-year strategy, implementing quarterly and annual OKRs across the org to ensure measurable progress on priorities
-- Developed internal communication strategy and built engagement cadences (townhalls, newsletters, team showcases) to improve transparency and alignment
-- Prepared strategic materials and executive comms on behalf of the VP, including townhall decks, board updates, and keynotes - ensuring confident delivery
-- Crafting narratives that inspired clarity, motivation, and strategic focus to motivate teams around shared goals
-
-### Transformation Lead at Creative Play Lab, The LEGO Group
-**2021 - Present**
-
-- Supporting our SVP and their LT in transforming our Innovation department into a global force of creativity & pioneering excellence by focusing on leadership capabilities and org alignment
-- Coached and aligned 4 leadership teams (SVP-level and below), increasing clarity of purpose, decision velocity, and collaboration—measured by 15% increase in people leader rating scores
-- Launched a monthly leadership forum with 80%+ participation, strengthening cohesion, alignment, and upward visibility across teams
-- Implemented the OKR framework across the org, achieving 90% adoption rate within our first year
-- Delivered 3 tailored leadership development programs (Trust-based Leadership, Change Leadership, Resiliency) increasing confidence and alignment across the 30 leaders in our dept.
-
-### Agile Transformation Coach @ Nuuday
-**2019 - 2021**
-
-- Part of the planning group for Scandinavia's largest enterprise agile transformation (2,500+ employees), embedding agile ways of working in a complex telco environment alongside McKinsey Consulting Group
-- Built & launched the Nuuday Agile Playbook, adopted by 1,500+ employees in the first month
-- Embedded OKRs, agile rituals, and value tracking to focus execution on business outcomes
-- Mentored Tribe Leads and Product Owners, boosting agile maturity and team satisfaction with 10% in the first 6 months despite massive changes to WoW
-- Part of launching YouTV, a new streaming experience, with a focus on building a startup culture and fast-paced agile delivery despite being in a large corp
-- Coached and facilitated multiple agile teams (within a 200+ person tribe), accelerating time-to-market for core product features by fostering a startup mindset in a legacy org.
-
-### Innovation Design Consultant @ TDC's B2B innovation lab
-**2017 - 2019**
-
-- Drove early concept experimentation within TDC's B2B innovation lab—bridging user insights and business strategy to inform investments
-- Designed and validated new product opportunities using prototyping, rapid prototyping, and customer testing—cutting time-to-insight by 70%
-- Led cross-functional co-creation sessions with universities, customers, and external partners to ensure relevance, desirability, and commercial viability
-- Helped instill an experimentation mindset in other departments, and influenced how leadership engaged with early-stage ideas
-
-### Management Assistant @ 4Finance
-**2012 - 2015**
-
-- Second hire in the Danish office of a growing international company backed by private investors
-- Supported the Country Manager through scale-up from 3 to 40 employees—acting as a trusted right hand across operational coordination, internal and external comms, hiring support, and local office setup
-- Played a key role in building structure and momentum during early-stage growth, gaining hands-on experience with entrepreneurial leadership, stakeholder navigation, and flexible problem-solving in a fast-paced & global environment
-
----
-
-## Education
-
-### IT University of Copenhagen
-**2015 - 2017**  
-MSc in Innovation Management
-
-### IT University of Copenhagen
-**2012 - 2015**  
-BA in Digital Media & Design
+This is the core of the Chief of Staff role at Veo: aligning strategy, planning cycles, leadership forums, cross-functional decisions, dependencies, communication, and organisational design. It’s the work I already do — and love.
 
 ---
 
 ## Skills
 
-Leadership | Innovation | Communication | Strategic Thinking & Messaging | OKRs & Goal Alignment | Stakeholder Management & Influence | Agile & Lean | Facilitation
+Operating Rhythms & Planning Cycles · OKRs & Strategy Execution · Cross-Functional Alignment · Organisational Design & Capability Planning · Leadership Advisory & Coaching · Strategic Communication & Narrative Building · Risk & Dependency Surfacing · Team Effectiveness & Culture Building
 
+---
+
+## Experience
+
+### Tribe Coach @ DFDS
+**August 2025 – Present**
+
+- Designed and ran the Tribe’s full planning cadence and OKR cycle, improving prioritisation, decision clarity, and execution readiness across nine product and engineering teams.  
+- Facilitated leadership offsites and strategy sessions that increased alignment, capability visibility, and strategic focus.  
+- Partnered with the CTO on portfolio structure, cross-team dependencies, and organisational implications of new AI initiatives.  
+- Introduced streamlined decision forums and communication formats that strengthened leadership cohesion and accelerated follow-through.
+
+**Why this matters for Veo:**  
+Direct experience acting as a Chief of Staff for a large tech organisation — creating operating rhythm, enabling engineering and product collaboration, driving cross-team clarity, and partnering closely with a CTO.
+
+---
+
+### Extended People Partner @ The LEGO Group
+**January 2024 – September 2025**
+
+- Partnered with VPs and leadership teams across engineering and product to align strategy, capability needs, and organisational execution.  
+- Led an organisational redesign that improved structure and teaming, contributing to a +5-point rise in Motivation & Satisfaction.  
+- Embedded OKRs across Play Engineering, improving prioritisation, progress measurement, and execution consistency.  
+- Introduced communication and insight rhythms that increased transparency and strengthened alignment in a 300-person tech organisation.  
+- Crafted data-backed narratives and executive materials used in leadership and board forums, improving decision quality and clarity.
+
+**Why this matters for Veo:**  
+Hands-on experience with org design, planning cycles, leadership alignment, and strategic communication inside a complex engineering and product environment — exactly the backbone a CPTO needs.
+
+---
+
+### Transformation Lead @ Creative Play Lab, The LEGO Group
+**September 2021 – September 2025**
+
+- Supported the SVP through scale-up from 70 → 300+ people across hardware, software, product, design, and AI disciplines.  
+- Increased leadership team effectiveness by 15% through coaching, structural improvements, and alignment interventions.  
+- Implemented OKRs with 90% adoption, establishing a reliable planning and execution model.  
+- Launched monthly leadership forums for 30 leaders, improving cross-functional insight and strategic cohesion.  
+- Led a trust and openness program grounded in Pulse and qualitative insights that strengthened collaboration and psychological safety.
+
+**Why this matters for Veo:**  
+Experience scaling a multidisciplinary builder organisation mirrors Veo’s growth. You’ve already shaped the leadership forums, decision structures, and cross-functional DNA needed to maintain cohesion at scale.
+
+---
+
+### Agile Transformation Coach @ Nuuday
+**January 2019 – August 2021**
+
+- Co-led Scandinavia’s largest enterprise agile transformation (2,500 people), improving flow across product, engineering, and business.  
+- Created the Nuuday Agile Playbook adopted by 1,500+ employees, accelerating shared understanding of roles and execution.  
+- Embedded OKRs, value tracking, and leadership rituals to focus organisational effort on measurable outcomes.  
+- Coached Tribe Leads and Product Owners, resulting in a 10% uplift in team satisfaction.
+
+**Why this matters for Veo:**  
+Deep familiarity with engineering and product ways of working, delivery processes, prioritisation, and cross-team alignment — foundational for shaping how Builders plan, collaborate, and execute.
+
+---
+
+### Innovation Design Consultant @ TDC B2B Innovation Lab
+**August 2017 – February 2019**
+
+- Designed and tested early-stage product concepts, reducing time-to-insight by 70%.  
+- Translated user insights into strategic recommendations and investment guidance.  
+- Helped teams adopt rapid experimentation and validation practices.
+
+**Why this matters for Veo:**  
+You understand product development from the inside — user needs, experimentation, and early-stage product shaping — strengthening your ability to align product and engineering priorities.
+
+---
+
+### HR Consultant @ Netcompany
+**September 2015 – August 2017**
+
+- Strengthened talent pipelines, leadership readiness, and onboarding in a high-growth tech environment.  
+- Built early experience with fast-paced organisational scaling and people operations.
+
+**Why this matters for Veo:**  
+Early grounding in tech-driven scaling supports your ability to plan capability needs and partner on promotions, growth, and performance cycles.
+
+---
+
+### User Experience Researcher @ KMD
+**June 2014 – October 2015**
+
+- Conducted user research that shaped product strategy and improved collaboration between engineering and business leaders.  
+- Introduced user-centric processes that strengthened communication and clarity.
+
+**Why this matters for Veo:**  
+You naturally bridge product, engineering, and business — critical for surfacing risks, aligning teams, and supporting cross-functional reviews.
+
+---
+
+### Management Assistant @ 4Finance
+**April 2012 – May 2015**
+
+- Supported the Country Manager through scale-up from 3 → 40 employees.  
+- Built foundational processes, coordinated hiring, and developed internal communication during rapid growth.
+
+**Why this matters for Veo:**  
+You’ve been the operational right hand before — building structure, enabling speed, and maintaining clarity during scale-ups.
+
+---
+
+## Education
+
+### IT University of Copenhagen  
+**2015 – 2017**  
+MSc in Innovation Management
+
+### IT University of Copenhagen  
+**2012 – 2015**  
+BA in Digital Media & Design
